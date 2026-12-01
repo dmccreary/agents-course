@@ -1,3 +1,9 @@
+---
+image: img/cover.png
+social:
+  cards: false
+---
+
 # Building Intelligent Agents with AI
 
 ![](./img/cover.png)
